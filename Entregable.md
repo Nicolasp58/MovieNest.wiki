@@ -17,3 +17,5 @@ MovieNest resuelve este problema permitiendo que solo quienes han comprado una p
 
 ## Diagrama de clases
 ![image](https://github.com/user-attachments/assets/16f076f2-06d7-402f-8417-aa2b21ebf202)
+
+## Diagrama de arquitectura
