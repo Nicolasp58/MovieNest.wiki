@@ -10,7 +10,7 @@ El proyecto abarca el desarrollo de una interfaz intuitiva para la compra y repr
 * Administradores: Encargados de gestionar el catálogo de películas y moderar reseñas.
 * Desarrolladores: Equipo técnico responsable del diseño y mantenimiento de la plataforma.
 
-## ¿Que nos diferencia?
+## ¿Que nos diferencia? (funcionalidad interesante)
 En muchas plataformas de películas y reseñas, las opiniones pueden ser manipuladas por usuarios que no han visto la película, afectando la credibilidad de las valoraciones. Esto dificulta que los compradores tomen decisiones informadas.
 
 MovieNest resuelve este problema permitiendo que solo quienes han comprado una película puedan dejar reseñas. Esto garantiza opiniones reales y confiables, ayudando a otros usuarios a elegir con mayor seguridad. Además, la plataforma facilita el acceso a una amplia biblioteca de películas con opciones de compra y visualización inmediata.
