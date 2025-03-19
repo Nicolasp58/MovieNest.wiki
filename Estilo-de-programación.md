@@ -1,1 +1,1 @@
-# Reglas
+# Estilo
