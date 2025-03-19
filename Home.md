@@ -5,6 +5,7 @@ MovieNest es una plataforma en línea que te permite comprar y ver las película
 * [Entregable](https://github.com/Nicolasp58/MovieNest/wiki/Entregable)
 * [Estilo de programación](https://github.com/Nicolasp58/MovieNest/wiki/Estilo-de-programaci%C3%B3n)
 * [Reglas de programación](https://github.com/Nicolasp58/MovieNest/wiki/Reglas-de-programaci%C3%B3n)
+* [Pantallazos](https://github.com/Nicolasp58/MovieNest/wiki/Pantallazos)
 
 ## Creado por:
 * Isabela Osorio Botero
