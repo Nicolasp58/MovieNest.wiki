@@ -20,7 +20,7 @@ MovieNest resuelve este problema permitiendo que solo quienes han comprado una p
 
 ## Diagrama de arquitectura
 Versión sin vistas ya que al ser muchas se extiende el diagrama:
-![Diagrama sin vista](https://ibb.co/hFJ5P3NZ)
+https://ibb.co/hFJ5P3NZ
 
 Versión extendida con vistas:
-![Diagrama completo](https://ibb.co/hJkfy7hM)
+https://ibb.co/hJkfy7hM
